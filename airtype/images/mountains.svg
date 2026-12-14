@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 120" fill="none" stroke="#161616" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <path id="pine" fill="#161616" stroke-width=".6" d="M0 0 .8 5 3 10 1 9l4 7-3-1 4.7 8-4-2L8 30l-5-2.6 6 9-5-2 7 10-10-3v5h-2v-5l-9 3.2 6-10-4.6 2.4 5.8-10-5 2.8 6-9-4.5 2.3 4.8-8-3.6 1.5L-1 9l-2 1Z"/>
+    <g id="grove">
+      <use href="#pine" transform="translate(0 12) scale(.55)"/>
+      <use href="#pine" transform="translate(8 0) scale(.86)"/>
+      <use href="#pine" transform="translate(17 15) scale(.5)"/>
+      <use href="#pine" transform="translate(24 8) scale(.65)"/>
+      <use href="#pine" transform="translate(31 19) scale(.4)"/>
+      <use href="#pine" transform="translate(37 24) scale(.3)"/>
+    </g>
+  </defs>
+  <!-- Morning sky -->
+  <circle cx="188" cy="37" r="20" stroke-width="1.15"/>
+  <path d="M201 16h23m-9-4h13M38 41h27m-15-4h20m83-10h18m-5-4h7M219 48h25m-17-4h22" stroke-width=".85"/>
+  <path d="M83 20q4 0 6 4 1-5 7-6m-25 9q3 0 5 3 1-4 5-4m12 6q3 0 4 3 2-4 5-4"/>
+  <!-- Ridges and snow -->
+  <path fill="white" d="M9 82 36 64l5 1 19-14 5 1 11-6 21 14L132 21l10 10 5 1 17 19 6-1 17 15 24-26 7 6 5 1 15 16 12-4 38 27Z"/>
+  <path d="m43 69 22-17 4 3 7-9-1 8 9 5 3 6 10-5m-33 5 10-10-3 8 8-3m-3 7 10-4m13-5 18-11 5 1 10-27 2 12 5 7 2 11 9-4 5 7 9-3m-32-18-6 20 7-5 2 9 4-12m31 5 7 12 10 3 9 8m-1-16 11-3 5-15 5 19 7-5 6 6 5-2m-21-7 2 14 7-3 4 5m-14-12-7 10-2-6-9 8"/>
+  <path fill="#161616" stroke="none" d="m132 21-9 21-10 5 8-10-18 18-4 2 21-25Zm-10 29-9 14 4-10-14 9 11-11Zm14-16 13 12-8-5 1 8Zm74 8-5 11-4 1Zm-135 7-8 8 3-1-8 9Z"/>
+  <path stroke-width=".85" d="m106 60-12 9m14-7-8 6m11-4-3 3m13-12-4 9m11-8-6 7m18-12 5 5m-6-2 5 6m7-7 10 8m-11-5 5 5m12-6 3 6-2-1m30 4-5 5m10-3-4 4m19-10 1 7m3-4 3 5m-143-9 5 5"/>
+  <path fill="white" d="M11 85q29-26 58-16t43 3q28-12 42-4 30 15 60 4 49-20 74 13"/>
+  <path d="M50 66q45-6 96 19m85-18q-34 3-73 18m-56-10q-10-8-25-10m122 10q-18 2-25 6m-57-6 21 8m-6-10 10 5m-7-7 12 6" stroke-width="1"/>
+  <!-- Wooded shoreline -->
+  <use href="#grove" transform="translate(64 70) scale(.45)"/>
+  <use href="#grove" transform="translate(81 77) scale(.28)"/>
+  <use href="#grove" transform="translate(45 62) scale(.65)"/>
+  <use href="#grove" transform="translate(10 51) scale(1 1.04)"/>
+  <use href="#pine" transform="translate(34 37) scale(1.16)"/>
+  <use href="#grove" transform="translate(236 73) scale(-.4 .4)"/>
+  <use href="#grove" transform="translate(257 64) scale(-.65 .65)"/>
+  <use href="#grove" transform="translate(283 55) scale(-.9 .95)"/>
+  <use href="#pine" transform="translate(263 39) scale(1.2)"/>
+  <use href="#pine" transform="translate(290 68) scale(.53)"/>
+  <path fill="#161616" d="M3 91q25-10 47-6l33 4 21 4-90 1Zm198 0 27-3 34-6 24 6 11 4Z"/>
+  <path d="M6 94h101m-83 3h42m-28 3h13m9 0h25m-43 4h15m16 1h33m-23-6h38m-12-4h23m-33-5h129m-112-4h86m7 7h85m-76 4h59m-70 3h29m11 1h16m-45 4h32m-80-12h28m-19 4h20m-69 3h31m-37 4h21m-43 6h30m33-5h22m-10 5h33m-83 4h26m-6-5h13" stroke-width="1.1"/>
+</svg>
