@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" fill="none">
+  <rect width="1024" height="1024" fill="#111111" />
+  <!-- Original voice waveform (solid) -->
+  <rect x="152" y="388" width="86" height="248" rx="43" fill="#FFFFFF" />
+  <rect x="274" y="236" width="86" height="552" rx="43" fill="#FFFFFF" />
+  <rect x="396" y="332" width="86" height="360" rx="43" fill="#FFFFFF" />
+  <!-- Mirrored cloned waveform (outlined, matching 86px outer width) -->
+  <rect x="555" y="345" width="60" height="334" rx="30" stroke="#FFFFFF" stroke-width="26" />
+  <rect x="677" y="249" width="60" height="526" rx="30" stroke="#FFFFFF" stroke-width="26" />
+  <rect x="799" y="401" width="60" height="222" rx="30" stroke="#FFFFFF" stroke-width="26" />
+</svg>

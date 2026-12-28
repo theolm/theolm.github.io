@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mimik — Clonagem de voz com IA offline</title>
+    <meta
+      name="description"
+      content="Transforme texto em narração com a sua voz. Compare a amostra e a voz clonada. Em breve para iOS e Android."
+    />
+    <meta name="theme-color" content="#faf9f6" media="(prefers-color-scheme:light)" />
+    <link rel="alternate" hreflang="en" href="index.html" />
+    <link rel="icon" href="assets/icon.svg" />
+    <link rel="preload" href="assets/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="main.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Ir ao conteúdo</a>
+    <header class="wrap">
+      <a class="brand" href="index-pt.html">
+        <img src="assets/icon.svg" alt="" width="38" height="38" />
+        Mimik
+      </a>
+      <nav id="nav">
+        <a href="#how">Como funciona</a>
+        <a href="#pricing">Preço</a>
+        <a href="#faq">Dúvidas</a>
+        <a href="privacy-pt.html">Privacidade</a>
+      </nav>
+      <div class="tools">
+        <a class="lang" href="index.html" aria-label="English" title="English">
+          <svg aria-hidden="true" class="ic globe" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="9" />
+            <ellipse cx="12" cy="12" rx="4" ry="9" />
+            <path d="M3 12h18" />
+          </svg>
+          EN
+        </a>
+        <a class="button" href="support-pt.html">
+          Suporte
+          <svg aria-hidden="true" class="ic arrow" viewBox="0 0 24 24">
+            <path d="M5 19 19 5M6 5h13v13" />
+          </svg>
+        </a>
+        <button class="menuButton" aria-label="Menu" aria-expanded="false" aria-controls="nav">
+          <svg aria-hidden="true" class="ic menu" viewBox="0 0 24 24">
+            <path d="M3 8h18M3 16h18" />
+          </svg>
+        </button>
+      </div>
+    </header>
+    <main id="main">
+      <section class="hero wrap">
+        <div class="intro">
+          <div class="eyebrow">
+            <i></i>
+            Em breve para iOS e Android
+          </div>
+          <h1>
+            Seu texto.
+            <br />
+            <em>Sua voz.</em>
+          </h1>
+          <p>
+            Clone sua voz com uma gravação curta. Transforme texto em fala natural no próprio
+            aparelho.
+          </p>
+        </div>
+        <div class="art">
+          <canvas aria-hidden="true"></canvas>
+          <div class="orb"></div>
+          <button class="motion" type="button" aria-label="Pausar animação" title="Pausar animação">
+            <svg class="ic" aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M8 5v14M16 5v14" stroke-width="3" />
+            </svg>
+          </button>
+        </div>
+        <div class="demo">
+          <div class="player">
+            <button id="play" aria-label="Ouvir demonstração">
+              <svg aria-hidden="true" class="ic play" viewBox="0 0 24 24">
+                <path
+                  d="M7 4.7Q7 3 8.6 4L20 11Q21.6 12 20 13L8.6 20Q7 21 7 19.3Z"
+                  fill="currentColor"
+                  stroke="none"
+                /></svg
+              ><svg aria-hidden="true" class="ic pause" viewBox="0 0 24 24">
+                <path d="M8 5v14M16 5v14" stroke-width="4" />
+              </svg>
+            </button>
+            <div class="seek">
+              <div class="bars"></div>
+              <input type="range" min="0" max="1000" value="0" aria-label="Posição do áudio" />
+            </div>
+            <time>0:00</time>
+          </div>
+          <div class="tracks">
+            <button aria-pressed="true" data-track="brsample">Amostra original</button>
+            <svg aria-hidden="true" class="ic arrow" viewBox="0 0 24 24">
+              <path d="M5 19 19 5M6 5h13v13" />
+            </svg>
+            <button aria-pressed="false" data-track="br">Voz clonada</button>
+          </div>
+          <audio preload="metadata" src="assets/brsample.mp3"></audio>
+          <span role="status"></span>
+          <details class="transcript">
+            <summary>Transcrições</summary>
+            <p lang="pt-BR">
+              “Quando eu era criança, adorava ouvir histórias antes de dormir. Eu ficava imaginando
+              como seria conhecer aqueles lugares.”
+            </p>
+            <p>“Cada voz conta uma história. Como vai soar a sua?”</p>
+          </details>
+        </div>
+      </section>
+      <section class="features wrap">
+        <div>
+          <svg aria-hidden="true" class="ic wave" viewBox="0 0 24 24">
+            <path d="M2 10v4m4-8v12m4-15v18m4-14v10m4-12v14m4-9v4" />
+          </svg>
+          <h3>Mais de 600 idiomas</h3>
+          <p>Escreva no idioma do seu público.</p>
+        </div>
+        <div>
+          <svg aria-hidden="true" class="ic lock" viewBox="0 0 24 24">
+            <rect x="4" y="10" width="16" height="12" rx="3" />
+            <path d="M7 10V7a5 5 0 0110 0v3m-5 5v2" />
+          </svg>
+          <h3>No seu aparelho</h3>
+          <p>Gere offline depois do primeiro download.</p>
+        </div>
+        <div>
+          <svg aria-hidden="true" class="ic infinity" viewBox="0 0 24 24">
+            <path
+              d="M12 12C8 6 7 6 5.4 6 0 6 0 18 5.4 18 10 18 14 6 18.6 6 24 6 24 18 18.6 18 17 18 16 18 12 12Z"
+            />
+          </svg>
+          <h3>Compra única</h3>
+          <p>Teste 10 gerações grátis. Sem assinatura.</p>
+        </div>
+      </section>
+      <section id="how" class="wrap block">
+        <h2>Como funciona</h2>
+        <ol>
+          <li>
+            <div class="illustration step0"></div>
+            <h3>Grave uma amostra</h3>
+            <p>
+              Leia por cerca de 15 segundos em um lugar silencioso ou importe um áudio. Recorte o
+              trecho e salve sua voz.
+            </p>
+          </li>
+          <li>
+            <div class="illustration step1"></div>
+            <h3>Escreva o roteiro</h3>
+            <p>
+              Digite o texto, escolha o idioma e ajuste o equilíbrio entre velocidade e qualidade.
+            </p>
+          </li>
+          <li>
+            <div class="illustration step2"></div>
+            <h3>Ouça e compartilhe</h3>
+            <p>
+              Mude uma frase e gere outra versão. Envie por mensagem ou exporte em WAV para editar.
+            </p>
+          </li>
+        </ol>
+      </section>
+      <section id="pricing" class="wrap">
+        <div>
+          <small>Mimik Unlimited</small>
+          <h2>
+            Pague uma vez.
+            <br />
+            <em>Crie sempre.</em>
+          </h2>
+        </div>
+        <div>
+          <h3>10 gerações grátis</h3>
+          <p>
+            Cada áudio gerado com sucesso conta, inclusive os temporários. Depois de dez, uma compra
+            opcional libera gerações ilimitadas para sempre. Mesmo sem comprar, você pode ouvir e
+            compartilhar os áudios salvos.
+          </p>
+          <b>
+            <svg aria-hidden="true" class="ic check" viewBox="0 0 24 24">
+              <path d="m4 12 5 5L20 6" />
+            </svg>
+            Sem cobrança automática
+          </b>
+        </div>
+      </section>
+      <section class="wrap block split" id="faq">
+        <div>
+          <h2>Dúvidas</h2>
+          <a class="more" href="support-pt.html">
+            Falar com o suporte
+            <svg aria-hidden="true" class="ic arrow" viewBox="0 0 24 24">
+              <path d="M5 19 19 5M6 5h13v13" />
+            </svg>
+          </a>
+        </div>
+        <div>
+          <details>
+            <summary>Posso testar o app aqui?</summary>
+            <p>
+              O player compara uma voz sintética de referência com uma nova frase criada pelo motor
+              do Mimik. Os dois áudios são pré-gravados. O site não solicita acesso ao microfone.
+            </p>
+          </details>
+          <details>
+            <summary>Quando preciso de internet?</summary>
+            <p>
+              Para baixar o motor de voz (cerca de 1 GB), comprar ou restaurar o acesso. Depois da
+              configuração, você pode gravar, gerar e ouvir áudios offline.
+            </p>
+          </details>
+          <details>
+            <summary>Posso usar a voz de outra pessoa?</summary>
+            <p>
+              Use sua própria voz ou peça autorização explícita à pessoa. Nunca se passe por alguém
+              para enganar outras pessoas. Avise quem vai ouvir que o áudio é sintético.
+            </p>
+          </details>
+          <details>
+            <summary>Onde ficam minhas gravações?</summary>
+            <p>
+              O aparelho processa suas gravações e seus textos localmente. Você pode desativar o
+              histórico ou excluir áudios nos ajustes. Consulte a
+              <a href="privacy-pt.html">política de privacidade</a>
+              para entender os backups e diagnósticos.
+            </p>
+          </details>
+          <details>
+            <summary>Como faço para baixar o Mimik?</summary>
+            <p>
+              O Mimik está em testes internos para Android e iOS. Em breve estará disponível no
+              Google Play e na App Store.
+            </p>
+          </details>
+        </div>
+      </section>
+    </main>
+    <footer class="wrap">
+      <a class="brand" href="index-pt.html">
+        <img src="assets/icon.svg" alt="" width="38" height="38" />
+        Mimik
+      </a>
+      <span>© 2026 Mimik</span>
+      <a href="support-pt.html">Suporte</a>
+      <a href="privacy-pt.html">Política de privacidade</a>
+      <a href="index.html">English</a>
+    </footer>
+  </body>
+</html>
