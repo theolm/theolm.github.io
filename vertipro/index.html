@@ -1,44 +1,215 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>VertiPro Support</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>VertiPro — Salto vertical por vídeo</title>
+    <meta
+      name="description"
+      content="Grave um salto, marque a saída do chão e a aterrissagem. Veja a altura estimada e acompanhe sua evolução a cada treino."
+    />
+    <meta name="theme-color" content="#101010" />
+    <meta property="og:title" content="VertiPro — Salto vertical por vídeo" />
+    <meta property="og:image" content="https://theolm.github.io/vertipro/assets/jump.webp" />
+    <link rel="canonical" href="https://theolm.github.io/vertipro/" />
+    <link rel="alternate" hreflang="pt-BR" href="https://theolm.github.io/vertipro/index.html" />
+    <link rel="alternate" hreflang="en" href="https://theolm.github.io/vertipro/index-en.html" />
+    <link rel="alternate" hreflang="es" href="https://theolm.github.io/vertipro/index-es.html" />
+    <link rel="icon" href="assets/icon.svg" />
+    <link rel="preload" href="assets/barlow.ttf" as="font" type="font/ttf" crossorigin />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="site.js"></script>
+  </head>
+  <body>
     <header>
-        <div class="container">
-            <img src="images/app_icon.svg" alt="VertiPro Logo" class="logo">
-            <h1>VertiPro</h1>
+      <nav class="wrap">
+        <a class="logo" href="index.html"><img alt="" src="assets/icon.svg" />VertiPro</a>
+        <div class="links">
+          <a href="#demo">Como funciona</a><a href="#faq">Dúvidas</a
+          ><a href="mailto:me@theolm.dev">Suporte</a>
         </div>
+        <div class="right">
+          <label class="lang"
+            ><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="1.5">
+                <circle cx="10" cy="10" r="8" />
+                <ellipse cx="10" cy="10" rx="3.5" ry="8" />
+                <path d="M2 10H18" />
+              </g></svg
+            ><select aria-label="Idioma">
+              <option value="index.html" selected>PT</option>
+              <option value="index-en.html">EN</option>
+              <option value="index-es.html">ES</option>
+            </select></label
+          ><a class="cta" href="#download"
+            >Baixar app<svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true">
+              <path stroke="currentColor" fill="none" stroke-width="1.9" d="M4 16L16 4H5M16 4V15" /></svg
+          ></a>
+        </div>
+      </nav>
     </header>
     <main>
-        <section class="hero">
-            <div class="container">
-                <h2>The Jumper's Best Friend</h2>
-                <p>Measure your vertical jump using video. Track progress, analyze performance, and elevate your game.</p>
-                <a href="mailto:me@theolm.dev" class="cta-button">Contact Us</a>
+      <section class="hero">
+        <img class="art" src="assets/jump.webp" fetchpriority="high" alt="" />
+        <div class="wrap copy">
+          <div class="kicker"><i class="stripes" aria-hidden="true"></i>Salto vertical por vídeo</div>
+          <h1>Meça seu <span>salto vertical.</span></h1>
+          <p>
+            Grave um salto, marque a saída do chão e a aterrissagem. Veja a altura estimada e acompanhe sua
+            evolução a cada treino.
+          </p>
+          <div class="badges">
+            <a class="badge" href="https://apps.apple.com/app/id6747778685"
+              ><svg viewBox="0 0 24 24" aria-hidden="true" fill="white">
+                <path
+                  d="M17 0c.1 2.6-2.1 5.4-4.8 5.3C12 2.9 14.5.2 17 0M20.8 8a5.5 5.5 0 0 0 .9 9.4c-.7 2.1-3.1 6.4-5.4 6.4-1.6 0-2.3-1-4.2-1-2 0-2.8 1.1-4.3 1.1-2 0-5.9-5.3-5.9-10.4 0-4.7 2.8-7.4 6-7.4 1.8 0 3.2 1.1 4.3 1.1 1.4 0 3.1-1.3 4.9-1.2 1.6 0 3 .7 3.7 2"
+                /></svg
+              ><span><small>Baixar na</small>App Store</span></a
+            >
+            <a class="badge" href="https://play.google.com/store/apps/details?id=dev.theolm.jump"
+              ><svg viewBox="0 0 24 26" aria-hidden="true">
+                <path fill="#42c3ff" d="M1 1L13 13 1 25Z" />
+                <path fill="#33cd78" d="M1 1Q2 0 4 1L18 9 13 14Z" />
+                <path fill="#ff4353" d="M1 25Q2 26 4 25L18 17 13 12Z" />
+                <path fill="#ffcf36" d="M13 13L17 8.5 23 12Q24 13 23 14L17 17.5Z" /></svg
+              ><span><small>Disponível no</small>Google Play</span></a
+            >
+          </div>
+        </div>
+      </section>
+      <section class="wrap how" id="demo">
+        <div>
+          <div class="eyebrow"><i class="stripes" aria-hidden="true"></i>Como funciona</div>
+          <h2>Do vídeo à altura.</h2>
+          <div class="steps">
+            <div class="step">
+              <b>01</b>
+              <div>
+                <h3>Filme de lado</h3>
+                <p>
+                  Grave ou escolha um vídeo da galeria. Mantenha os pés e o chão visíveis durante todo o
+                  salto.
+                </p>
+              </div>
             </div>
-        </section>
-        <section class="features">
-            <div class="container">
-                <div class="feature">
-                    <h3>Jump Analysis</h3>
-                    <p>Record your jumps and receive detailed analysis of your height, flight time, and more.</p>
-                </div>
-                <div class="feature">
-                    <h3>Progress Tracking</h3>
-                    <p>Visualize your progress over time with intuitive charts and statistics.</p>
-                </div>
+            <div class="step">
+              <b>02</b>
+              <div>
+                <h3>Marque dois quadros</h3>
+                <p>
+                  Escolha o primeiro quadro com os dois pés no ar e o primeiro em que um pé volta a tocar o
+                  chão.
+                </p>
+              </div>
             </div>
-        </section>
+            <div class="step">
+              <b>03</b>
+              <div>
+                <h3>Compare as tentativas</h3>
+                <p>
+                  Salve o resultado no treino. Compare dois saltos lado a lado e acompanhe seu melhor salto de
+                  cada sessão.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <figure class="demo">
+          <video
+            preload="metadata"
+            muted
+            playsinline
+            poster="assets/frame.jpg"
+            aria-label="Exemplo de salto"
+            src="assets/jump.mp4"
+          ></video>
+          <div class="controls">
+            <button data-play="Reproduzir" data-pause="Pausar" aria-label="Reproduzir">
+              <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true">
+                <path fill="currentColor" />
+              </svg></button
+            ><input
+              type="range"
+              aria-label="Posição do vídeo"
+              min="0"
+              max="1000"
+              step="1"
+              value="500"
+            /><output>500 ms</output>
+          </div>
+          <figcaption>Exemplo · 600 ms no ar<b>44 cm</b></figcaption>
+        </figure>
+      </section>
+      <section class="wrap faq" id="faq">
+        <div>
+          <div class="eyebrow"><i class="stripes" aria-hidden="true"></i>Suporte</div>
+          <h2>Dúvidas frequentes</h2>
+          <a href="mailto:me@theolm.dev">me@theolm.dev</a>
+        </div>
+        <div>
+          <details>
+            <summary>Como a altura é calculada?</summary>
+            <p>
+              O VertiPro estima a altura pelo tempo no ar. No exemplo, a saída ocorre em 200 ms e a
+              aterrissagem em 800 ms. Esses 600 ms de voo correspondem a cerca de 44 cm. A escolha dos quadros
+              e a postura ao aterrissar afetam o resultado.
+            </p>
+          </details>
+          <details>
+            <summary>Preciso de um sensor?</summary>
+            <p>
+              Basta a câmera do celular. Para facilitar a marcação, use boa iluminação, apoie o celular e
+              mantenha a velocidade original do vídeo.
+            </p>
+          </details>
+          <details>
+            <summary>Onde ficam meus vídeos?</summary>
+            <p>
+              Os clipes ficam no aparelho. O app envia métricas de uso, incluindo a altura medida, e
+              relatórios de falhas ao Firebase. Consulte a política de privacidade para saber mais.
+            </p>
+          </details>
+          <details>
+            <summary>Como falar com o suporte?</summary>
+            <p>
+              Escreva para <a href="mailto:me@theolm.dev">me@theolm.dev</a> com o modelo do aparelho, a versão
+              do app e o que aconteceu. Evite enviar vídeos pessoais.
+            </p>
+          </details>
+        </div>
+      </section>
+      <section id="download" class="download">
+        <div class="wrap">
+          <h2>Seu próximo salto.</h2>
+          <div class="badges">
+            <a class="badge" href="https://apps.apple.com/app/id6747778685"
+              ><svg viewBox="0 0 24 24" aria-hidden="true" fill="white">
+                <path
+                  d="M17 0c.1 2.6-2.1 5.4-4.8 5.3C12 2.9 14.5.2 17 0M20.8 8a5.5 5.5 0 0 0 .9 9.4c-.7 2.1-3.1 6.4-5.4 6.4-1.6 0-2.3-1-4.2-1-2 0-2.8 1.1-4.3 1.1-2 0-5.9-5.3-5.9-10.4 0-4.7 2.8-7.4 6-7.4 1.8 0 3.2 1.1 4.3 1.1 1.4 0 3.1-1.3 4.9-1.2 1.6 0 3 .7 3.7 2"
+                /></svg
+              ><span><small>Baixar na</small>App Store</span></a
+            >
+            <a class="badge" href="https://play.google.com/store/apps/details?id=dev.theolm.jump"
+              ><svg viewBox="0 0 24 26" aria-hidden="true">
+                <path fill="#42c3ff" d="M1 1L13 13 1 25Z" />
+                <path fill="#33cd78" d="M1 1Q2 0 4 1L18 9 13 14Z" />
+                <path fill="#ff4353" d="M1 25Q2 26 4 25L18 17 13 12Z" />
+                <path fill="#ffcf36" d="M13 13L17 8.5 23 12Q24 13 23 14L17 17.5Z" /></svg
+              ><span><small>Disponível no</small>Google Play</span></a
+            >
+          </div>
+        </div>
+      </section>
     </main>
     <footer>
-        <div class="container">
-            <p>&copy; 2025 VertiPro. All rights reserved.</p>
-            <p><a href="/privacy_policy.html">Privacy Policy</a></p>
+      <div class="wrap foot">
+        <a class="logo" href="index.html"><img alt="" src="assets/icon.svg" />VertiPro</a>
+        <div class="footlinks">
+          <a href="privacy_policy.html">Política de privacidade</a><a href="terms.html">Termos de uso</a
+          ><a href="mailto:me@theolm.dev">Suporte</a>
         </div>
+        <small>© 2026 Theodoro Mota</small>
+      </div>
     </footer>
-</body>
+  </body>
 </html>

@@ -1,83 +1,132 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Privacy Policy – VertiPro</title>
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <header>
-    <div class="container">
-        <a href="index.html"><img src="images/app_icon.svg" alt="VertiPro Logo" class="logo"></a>
-        <a href="index.html" style="text-decoration: none; color: inherit;"><h1>VertiPro</h1></a>
-    </div>
-  </header>
-  <main>
-    <div class="container" style="padding-top: 2rem; padding-bottom: 2rem;">
-      <div style="background-color: #fff; padding: 2rem; border-radius: 5px; box-shadow: 0 2px 4px rgba(0,0,0,0.1);">
-        <h2>Privacy Policy</h2>
-        <p><strong>Last updated:</strong> July 1, 2025</p>
-
-        <h3>1. Data Collection</h3>
-        <p>
-          VertiPro <strong>does not collect any personally identifiable information</strong> such as name, email address, phone number, or location.
-        </p>
-        <p>
-          We only collect <strong>anonymous analytics data</strong>, such as usage and performance metrics, to improve the app experience. We use <strong>Firebase Analytics</strong> and related services provided by the Firebase platform.
-        </p>
-
-        <h3>2. Permissions Used</h3>
-        <p>
-          The app requests the following permissions:
-          <ul>
-            <li><strong>Camera:</strong> To record videos used for jump measurement.</li>
-            <li><strong>Storage:</strong> To save and access videos locally on your device.</li>
-          </ul>
-          All videos are processed <strong>locally</strong> on the user's device. No videos are uploaded to external servers.
-        </p>
-
-        <h3>3. Use and Sharing of Data</h3>
-        <p>
-          Data collected through Firebase is used <strong>solely to analyze and improve the app</strong>.
-          <br />
-          <strong>No data is shared with third parties</strong> for marketing, advertising, or commercial purposes.
-        </p>
-
-        <h3>4. Payments</h3>
-        <p>
-          VertiPro is a paid app with access unlocked through purchase via official app store platforms:
-          <ul>
-            <li>Google Play Store (Android)</li>
-            <li>Apple App Store (iOS)</li>
-          </ul>
-          The app <strong>does not process or store payment information</strong>. All transactions are handled by the app stores.
-        </p>
-
-        <h3>5. Minimum Age</h3>
-        <p>
-          The app <strong>does not have a minimum age requirement</strong>, but we recommend parental guidance for users under 13 years of age.
-        </p>
-
-        <h3>6. User Support</h3>
-        <p>
-          If you have any questions, suggestions, or requests related to your privacy or app usage, feel free to contact us:
-          <br />
-          📧 <strong>me@theolm.dev</strong>
-        </p>
-
-        <h3>7. Changes to This Policy</h3>
-        <p>
-          This Privacy Policy may be updated from time to time. We recommend reviewing this page periodically to stay informed about any changes.
-        </p>
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Política de privacidade · VertiPro</title>
+    <meta
+      name="description"
+      content="Theodoro Mota é responsável pelo VertiPro e pelo tratamento dos dados descritos aqui. Esta política abrange o app para Android e iOS e este site. Você pode usar o app sem criar uma conta."
+    />
+    <meta name="theme-color" content="#101010" />
+    <meta property="og:title" content="Política de privacidade · VertiPro" />
+    <meta property="og:image" content="https://theolm.github.io/vertipro/assets/jump.webp" />
+    <link rel="canonical" href="https://theolm.github.io/vertipro/privacy_policy.html" />
+    <link rel="alternate" hreflang="pt-BR" href="https://theolm.github.io/vertipro/privacy_policy.html" />
+    <link rel="alternate" hreflang="en" href="https://theolm.github.io/vertipro/privacy_policy-en.html" />
+    <link rel="alternate" hreflang="es" href="https://theolm.github.io/vertipro/privacy_policy-es.html" />
+    <link rel="icon" href="assets/icon.svg" />
+    <link rel="preload" href="assets/barlow.ttf" as="font" type="font/ttf" crossorigin />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="site.js"></script>
+  </head>
+  <body>
+    <header>
+      <nav class="wrap">
+        <a class="logo" href="index.html"><img alt="" src="assets/icon.svg" />VertiPro</a>
+        <div class="links">
+          <a href="index.html#demo">Como funciona</a><a href="index.html#faq">Dúvidas</a
+          ><a href="mailto:me@theolm.dev">Suporte</a>
+        </div>
+        <div class="right">
+          <label class="lang"
+            ><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="1.5">
+                <circle cx="10" cy="10" r="8" />
+                <ellipse cx="10" cy="10" rx="3.5" ry="8" />
+                <path d="M2 10H18" />
+              </g></svg
+            ><select aria-label="Idioma">
+              <option value="privacy_policy.html" selected>PT</option>
+              <option value="privacy_policy-en.html">EN</option>
+              <option value="privacy_policy-es.html">ES</option>
+            </select></label
+          ><a class="cta" href="index.html#download"
+            >Baixar app<svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true">
+              <path stroke="currentColor" fill="none" stroke-width="1.9" d="M4 16L16 4H5M16 4V15" /></svg
+          ></a>
+        </div>
+      </nav>
+    </header>
+    <main class="wrap legal">
+      <h1>Política de privacidade</h1>
+      <p class="date">Atualizado em 30 de dezembro de 2026</p>
+      <p>
+        Theodoro Mota é responsável pelo VertiPro e pelo tratamento dos dados descritos aqui. Esta política
+        abrange o app para Android e iOS e este site. Você pode usar o app sem criar uma conta.
+      </p>
+      <h2>Vídeos e treinos</h2>
+      <p>
+        O app usa a câmera para gravar e a galeria para importar o vídeo escolhido. A gravação pode incluir
+        áudio do microfone. Você pode gerenciar as permissões nos ajustes do sistema. Sem acesso, algumas
+        opções de gravação ou importação podem ficar indisponíveis.
+      </p>
+      <p>
+        Os vídeos são processados no aparelho. Clipes, nomes e descrições dos treinos, datas, marcas de tempo,
+        taxa de quadros, resultados e preferências ficam no armazenamento local. O VertiPro não envia os
+        vídeos ao Firebase. Se você compartilhar um clipe, o destino escolhido receberá o arquivo. Backups do
+        sistema podem incluir dados do app, conforme suas configurações.
+      </p>
+      <h2>Dados enviados ao Google Firebase</h2>
+      <p>
+        O Firebase Analytics registra telas visitadas, ações como salvar ou excluir treinos e tocar em
+        compartilhar, altura de saltos em centímetros, maior altura registrada e totais de saltos e treinos.
+        Usamos esses dados para entender o uso e melhorar o app. O SDK pode incluir identificadores da
+        instalação e do dispositivo, versão do sistema e do app, idioma e localização aproximada inferida do
+        IP.
+      </p>
+      <p>
+        O Crashlytics envia identificadores de instalação, informações técnicas, registros de erros e rastros
+        de execução para diagnosticar falhas. O Google pode tratar esses dados em outros países. O Crashlytics
+        inicia a remoção de relatórios e identificadores associados após 90 dias. A retenção dos eventos no
+        Analytics depende da configuração do serviço. Relatórios agregados podem durar mais.
+      </p>
+      <h2>Site, compras e suporte</h2>
+      <p>
+        Este site não instala ferramentas de análise ou publicidade. O GitHub Pages registra endereços IP para
+        segurança. Ao seguir links de lojas, aplicam-se as políticas da Apple ou do Google. As lojas processam
+        pagamentos e reembolsos. O app não recebe dados de cartão.
+      </p>
+      <p>
+        Ao pedir suporte, você fornece seu e-mail, mensagem e eventuais anexos. Usamos esses dados para
+        responder e os mantemos pelo tempo necessário para atender ao pedido e cumprir obrigações legais.
+      </p>
+      <h2>Exclusão e direitos</h2>
+      <p>
+        Excluir tentativas ou sessões remove os registros do histórico. Arquivos de vídeo podem permanecer na
+        área do app. Para apagar os dados locais, limpe o armazenamento do app no Android ou apague o app no
+        iOS. Originais na galeria, backups, cópias compartilhadas e dados já enviados ao Firebase são
+        independentes.
+      </p>
+      <p>
+        Conforme a legislação aplicável, você pode solicitar acesso, correção, portabilidade ou exclusão, se
+        opor ao tratamento, retirar consentimento quando aplicável e reclamar à autoridade de proteção de
+        dados. Escreva para <a href="mailto:me@theolm.dev">me@theolm.dev</a>. Podemos precisar de informações
+        para localizar os dados, pois não há conta de usuário.
+      </p>
+      <h2>Menores e atualizações</h2>
+      <p>
+        Responsáveis podem solicitar informações sobre dados de menores pelo mesmo e-mail. Evite identificar
+        menores nos nomes de treinos ou compartilhar gravações sem autorização. Alterações nesta política
+        serão publicadas aqui com a nova data de revisão.
+      </p>
+      <p>
+        <a href="https://firebase.google.com/support/privacy">Firebase</a> ·
+        <a href="https://support.google.com/analytics/answer/7667196">Google Analytics</a> ·
+        <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages"
+          >GitHub Pages</a
+        >
+      </p>
+    </main>
+    <footer>
+      <div class="wrap foot">
+        <a class="logo" href="index.html"><img alt="" src="assets/icon.svg" />VertiPro</a>
+        <div class="footlinks">
+          <a href="privacy_policy.html">Política de privacidade</a><a href="terms.html">Termos de uso</a
+          ><a href="mailto:me@theolm.dev">Suporte</a>
+        </div>
+        <small>© 2026 Theodoro Mota</small>
       </div>
-    </div>
-  </main>
-  <footer>
-      <div class="container">
-          <p>&copy; 2025 VertiPro. All rights reserved.</p>
-          <p><a href="privacy_policy.html">Privacy Policy</a></p>
-      </div>
-  </footer>
-</body>
+    </footer>
+  </body>
 </html>
