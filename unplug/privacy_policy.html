@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Política de Privacidade · Unplug</title>
+    <meta
+      name="description"
+      content="Política de Privacidade do Unplug para Android e iOS, explicando o uso do serviço de Acessibilidade, armazenamento local de zonas de foco, câmera e Firebase."
+    />
+    <link rel="canonical" href="https://theolm.github.io/unplug/privacy_policy.html" />
+    <link rel="alternate" hreflang="pt-BR" href="https://theolm.github.io/unplug/privacy_policy.html" />
+    <link rel="alternate" hreflang="en" href="https://theolm.github.io/unplug/privacy_policy-en.html" />
+    <link rel="icon" href="assets/icon.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="site.js"></script>
+  </head>
+  <body>
+    <header>
+      <nav class="wrap">
+        <a class="logo" href="index.html"><img alt="" src="assets/icon.svg" />Unplug</a>
+        <div class="nav-links">
+          <a href="index.html">Início</a>
+          <a href="recovery_answers.html">Respostas de emergência</a>
+          <a href="mailto:me@theolm.dev">Suporte</a>
+          <select class="lang-select" aria-label="Idioma">
+            <option value="privacy_policy.html" selected>PT</option>
+            <option value="privacy_policy-en.html">EN</option>
+          </select>
+        </div>
+      </nav>
+    </header>
+    <main class="wrap legal">
+      <h1>Política de Privacidade</h1>
+      <p class="date">Atualizada em 1º de janeiro de 2027</p>
+      <p>
+        Theodoro Mota é o responsável pelo Unplug e o controlador dos dados descritos aqui. Esta política
+        cobre os aplicativos para Android e iOS e este site. Você pode usar o Unplug sem criar uma conta.
+      </p>
+
+      <h2>Dados armazenados apenas no dispositivo</h2>
+      <p>
+        Os nomes das suas zonas de foco, os aplicativos selecionados para bloqueio, os códigos QR gerados, as
+        metas e regras das zonas de exercício, o estado das sessões e suas preferências de aparência são
+        armazenados exclusivamente no seu dispositivo. O Unplug não envia nomes de zonas, nomes ou pacotes de
+        aplicativos selecionados, dados de exercícios nem valores de códigos QR para nenhum servidor.
+      </p>
+
+      <h2>Uso da API de Acessibilidade do Android</h2>
+      <p>
+        O Unplug utiliza o serviço de Acessibilidade do Android (<code>AccessibilityService</code>) somente
+        após o seu consentimento explícito nas Configurações do Android. O serviço observa apenas eventos de
+        troca de janela (<code>TYPE_WINDOW_STATE_CHANGED</code>) para identificar se um aplicativo escolhido
+        por você foi aberto durante uma zona ativa e exibir a tela de bloqueio de foco do Unplug.
+      </p>
+      <p>
+        O serviço tem <code>canRetrieveWindowContent="false"</code>: ele não lê texto da tela, mensagens,
+        senhas, histórico nem interage com outros aplicativos, e nunca transmite informações de uso de
+        aplicativos para fora do aparelho. Você pode desativar essa permissão a qualquer momento nas
+        Configurações do Android.
+      </p>
+
+      <h2>Tempo de Uso no iOS</h2>
+      <p>
+        Com sua autorização, o Unplug usa o Tempo de Uso para bloquear os apps, categorias e sites
+        escolhidos. O Unplug e suas extensões compartilham localmente nomes de zonas, identificadores
+        opacos da seleção e o estado dos temporizadores para exibir o bloqueio e iniciar o foco
+        agendado. Você pode revogar o acesso em Ajustes. As notificações e Atividades ao Vivo são opcionais.
+      </p>
+
+      <h2>Câmera, exercícios locais e exportação de PDF</h2>
+      <p>
+        A permissão de câmera é usada apenas quando você inicia explicitamente uma ação dentro do Unplug: para
+        escanear códigos QR de zonas de foco ou para contar repetições de exercícios (agachamentos e flexões)
+        com a câmera frontal.
+      </p>
+      <p>
+        Nos desafios de exercício, o processamento de postura acontece totalmente no dispositivo com um modelo
+        empacotado no aplicativo. Os quadros da câmera e os pontos de postura permanecem apenas em memória
+        durante o desafio e são descartados imediatamente ao fechar a câmera. Nenhuma foto, vídeo ou dado
+        biométrico/de movimento é gravado, salvo ou enviado.
+      </p>
+      <p>
+        Para códigos QR importados, o Unplug salva apenas uma impressão digital local (SHA-256) para
+        reconhecer o mesmo código. O aplicativo não abre links nem salva o texto original lido. Apenas códigos
+        gerados pelo Unplug podem ser exportados em PDF. Só o destino escolhido por você recebe o arquivo.
+      </p>
+
+      <h2>Dados enviados ao Google Firebase</h2>
+      <p>
+        Nas versões de produção configuradas com Firebase, o Unplug utiliza o Google Firebase Analytics e o Firebase Crashlytics para
+        entender eventos agregados de uso (como criação ou exclusão de uma zona, início/fim de foco,
+        conclusão de onboarding e uso da recuperação de emergência, além da contagem numérica de apps em uma
+        zona) e diagnosticar falhas técnicas.
+      </p>
+      <p>
+        <strong>Nunca enviamos</strong> nomes de zonas, listas/nomes de aplicativos instalados ou bloqueados,
+        códigos QR nem imagens, vídeos ou dados de postura da câmera ao Firebase. O SDK do Firebase pode
+        coletar identificadores de instalação, versão do sistema e do aplicativo, idioma, localização
+        aproximada derivada do IP e relatórios de erro/stack traces. O Crashlytics remove relatórios de falha
+        após 90 dias.
+      </p>
+
+      <h2>Site e suporte</h2>
+      <p>
+        Este site estático não usa cookies de publicidade nem ferramentas de rastreamento. O GitHub Pages pode
+        registrar endereços IP em logs técnicos de segurança. Ao enviar um e-mail de suporte, usamos seu
+        endereço e mensagem apenas para responder à sua solicitação.
+      </p>
+
+      <h2>Exclusão e direitos</h2>
+      <p>
+        Você pode excluir zonas individualmente dentro do Unplug ou limpar todos os dados locais desinstalando
+        o aplicativo ou limpando o armazenamento nas Configurações do Android. Para exercer direitos previstos
+        na LGPD ou em outras leis aplicáveis, entre em contato pelo e-mail
+        <a href="mailto:me@theolm.dev">me@theolm.dev</a>.
+      </p>
+    </main>
+    <footer>
+      <div class="wrap">
+        <span>Unplug · Theodoro Mota</span>
+        <div class="footer-links">
+          <a href="index.html">Início</a>
+          <a href="terms.html">Termos de Uso</a>
+          <a href="recovery_answers.html">Respostas de Emergência</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
